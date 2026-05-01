@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jhyomo Cafe | Authentic Newari Taste & Cozy Vibes in Kathmandu</title>
+    <meta name="description" content="Visit Jhyomo Cafe in Kagesori, Kathmandu. Famous Newari Khaja sets, Mint Cloud Hookah, and 4.9-star rated service. Book a table today!">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary: #D35400; /* Terracotta */
+            --secondary: #2C3E50; /* Charcoal */
+            --accent: #27AE60; /* Success Green */
+            --light: #F9F9F9;
+            --white: #ffffff;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Open Sans', sans-serif; line-height: 1.6; color: var(--secondary); background: var(--light); scroll-behavior: smooth; }
+        h1, h2, h3 { font-family: 'Montserrat', sans-serif; }
+
+        /* Navigation */
+        nav {
+            background: var(--white);
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .logo { font-size: 1.5rem; font-weight: 700; color: var(--primary); text-decoration: none; }
+        .nav-btns a {
+            text-decoration: none;
+            padding: 0.6rem 1.2rem;
+            border-radius: 5px;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+        .btn-call { background: var(--accent); color: white; margin-left: 10px; }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 100px 5% 60px;
+            text-align: center;
+        }
+        .hero h1 { font-size: 2.5rem; margin-bottom: 1rem; }
+        .hero p { font-size: 1.2rem; margin-bottom: 2rem; opacity: 0.9; }
+        .cta-group { display: flex; flex-direction: column; gap: 15px; align-items: center; }
+
+        /* General Button Style */
+        .btn {
+            display: inline-block;
+            padding: 1rem 2rem;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 700;
+            transition: 0.3s;
+            cursor: pointer;
+            border: none;
+        }
+        .btn-primary { background: var(--primary); color: white; width: 100%; max-width: 300px; }
+        .btn-secondary { background: white; color: var(--secondary); width: 100%; max-width: 300px; }
+
+        /* Quick Info Bar */
+        .info-bar {
+            background: var(--white);
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+            padding: 20px;
+            margin: -30px 5% 0;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        .info-item { text-align: center; font-size: 0.8rem; }
+        .info-item i { color: var(--primary); font-size: 1.2rem; margin-bottom: 5px; }
+
+        /* Section Styling */
+        section { padding: 60px 5%; }
+        .section-title { text-align: center; margin-bottom: 40px; }
+        .section-title h2 { font-size: 2rem; color: var(--secondary); }
+        .section-title .stars { color: #f1c40f; margin-top: 10px; }
+
+        /* Booking Form */
+        .booking-container { background: white; padding: 30px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
+        .form-group { margin-bottom: 15px; }
+        .form-group label { display: block; margin-bottom: 5px; font-weight: 600; }
+        .form-group input, .form-group select, .form-group textarea {
+            width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 5px; font-family: inherit;
+        }
+        #successMsg { display: none; background: #d4edda; color: #155724; padding: 15px; border-radius: 5px; margin-top: 20px; text-align: center; }
+
+        /* Testimonials */
+        .review-card { background: white; padding: 20px; border-radius: 10px; margin-bottom: 20px; border-left: 5px solid var(--primary); }
+        .review-card p { font-style: italic; margin-bottom: 10px; }
+        .review-card span { font-weight: bold; font-size: 0.9rem; }
+
+        /* Footer */
+        footer { background: var(--secondary); color: white; padding: 40px 5%; text-align: center; }
+        .footer-links { margin-top: 20px; display: flex; flex-direction: column; gap: 10px; }
+        .footer-links a { color: #bdc3c7; text-decoration: none; }
+
+        /* Desktop Adjustments */
+        @media (min-width: 768px) {
+            .cta-group { flex-direction: row; justify-content: center; }
+            .info-bar { grid-template-columns: repeat(4, 1fr); margin-top: -40px; }
+            .hero h1 { font-size: 3.5rem; }
+            .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <nav>
+        <a href="#" class="logo">JHYOMO CAFE</a>
+        <div class="nav-btns">
+            <a href="tel:9818486706" class="btn-call"><i class="fas fa-phone"></i> 981-8486706</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Authentic Newari Taste</h1>
+        <p>Experience the best Newari Khaja Set & Vibe in Kagesori, Kathmandu.</p>
+        <div class="cta-group">
+            <a href="#book" class="btn btn-primary">RESERVE A TABLE</a>
+            <a href="https://www.google.com/maps/dir//P96F%2BW+Kathmandu" class="btn btn-secondary" target="_blank">GET DIRECTIONS</a>
+        </div>
+    </section>
+
+    <!-- Info Bar -->
+    <div class="info-bar">
+        <div class="info-item">
+            <i class="fas fa-star"></i>
+            <p>4.9/5 Rating</p>
+        </div>
+        <div class="info-item">
+            <i class="fas fa-utensils"></i>
+            <p>Newari Cuisine</p>
+        </div>
+        <div class="info-item">
+            <i class="fas fa-wallet"></i>
+            <p>Rs 500–1,000</p>
+        </div>
+        <div class="info-item">
+            <i class="fas fa-clock"></i>
+            <p>Open until 10 PM</p>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="grid-2" style="padding: 60px 5%;">
+        
+        <!-- Booking Form Section -->
+        <section id="book" class="booking-container">
+            <div class="section-title" style="text-align: left; margin-bottom: 20px;">
+                <h2>Get a Quote / Book Table</h2>
+                <p>Planning an event or dinner? Let us know.</p>
+            </div>
+            <form id="quoteForm">
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" id="name" placeholder="Enter your name" required>
+                </div>
+                <div class="form-group">
+                    <label>Phone Number</label>
+                    <input type="tel" id="phone" placeholder="98XXXXXXXX" required>
+                </div>
+                <div class="form-group">
+                    <label>Number of Guests</label>
+                    <select id="guests">
+                        <option>1-2 People</option>
+                        <option>3-5 People</option>
+                        <option>6-10 People</option>
+                        <option>10+ (Event Request)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Message / Special Request</label>
+                    <textarea id="msg" rows="3" placeholder="e.g. Birthday celebration, Khaja set pre-order"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="max-width: 100%;">SEND SUBMISSION</button>
+            </form>
+            <div id="successMsg">✅ Thank you! We will call you shortly to confirm.</div>
+        </section>
+
+        <!-- Reviews Section -->
+        <section id="reviews">
+            <div class="section-title" style="text-align: left; margin-bottom: 20px;">
+                <h2>What Our Locals Say</h2>
+                <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            </div>
+            
+            <div class="review-card">
+                <p>"The Newari Khaja Set is amazing authentic, flavorful, and beautifully presented. Highly recommend the mint cloud hookah!"</p>
+                <span>- Basu Pakhrin Tamang (Local Guide)</span>
+            </div>
+
+            <div class="review-card">
+                <p>"Best quality food & drinks. Come visit them and treat yourself to great taste and good vibes!"</p>
+                <span>- Lakpa Sherpa</span>
+            </div>
+
+            <div class="review-card">
+                <p>"Superb environment, simple looks, service no words superb. Food: 5/5"</p>
+                <span>- Pradeep Lamichhane</span>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <h2 style="margin-bottom: 10px;">Jhyomo Cafe</h2>
+        <p>Manohara nagarpalika, Madan Aashrit ward 8,<br>Kagesori, Kathmandu 44600</p>
+        <div class="footer-links">
+            <a href="tel:9818486706"><i class="fas fa-phone"></i> 981-8486706</a>
+            <a href="https://www.google.com/maps/dir//P96F%2BW+Kathmandu" target="_blank"><i class="fas fa-map-marker-alt"></i> View on Google Maps</a>
+        </div>
+        <p style="margin-top: 30px; font-size: 0.7rem; opacity: 0.5;">&copy; 2024 Jhyomo Cafe. All rights reserved.</p>
+    </footer>
+
+    <!-- Functionality Script -->
+    <script>
+        // Handle Form Submission
+        document.getElementById('quoteForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Gather data
+            const formData = {
+                name: document.getElementById('name').value,
+                phone: document.getElementById('phone').value,
+                guests: document.getElementById('guests').value,
+                msg: document.getElementById('msg').value
+            };
+
+            console.log("Form Submitted:", formData);
+
+            // Simulate API Call / Success State
+            this.style.display = 'none';
+            document.getElementById('successMsg').style.display = 'block';
+
+            // In a real scenario, you would use fetch() to send this to a backend or EmailJS
+        });
+
+        // Smooth Scroll for links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
